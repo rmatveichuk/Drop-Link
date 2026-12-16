@@ -1,0 +1,14 @@
+{
+  "settings": {
+    "base_local_dir": "",
+    "dropbox_shared_folder": "",
+    "dropbox_app_key": "",
+    "dropbox_app_secret": "",
+    "dropbox_refresh_token": "",
+    "sync_interval_minutes": 5,
+    "clickup_api_key": "",
+    "clickup_team_id": "",
+    "clickup_enabled": true
+  },
+  "projects": {}
+}

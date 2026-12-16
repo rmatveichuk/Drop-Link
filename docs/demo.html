@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Drop Link · Courtyard House</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#10151c;--ink:#f1f5fa;--muted:#a4b5c7;--line:#34404f;--surface:#19212b;--blue:#8ec8ff;--green:#82dfba;--mono:'Cascadia Mono',Consolas,monospace}
+body{background:var(--bg);color:var(--ink);margin:0;font:15px/1.5 'Segoe UI',system-ui,sans-serif}
+main{max-width:1180px;width:93%;margin:auto;padding:clamp(20px,4vh,52px) 0}
+head,h1,h2,p{margin:0}h1{font-size:clamp(21px,2.6vw,31px);letter-spacing:-.04em}h2{font-size:18px;font-weight:600;letter-spacing:-.02em}
+header,footer,.line,.pair,.group,.actions,.row,.title{display:flex;align-items:center;gap:14px}
+header,footer,.line,.actions,.row{justify-content:space-between}header{padding-bottom:26px}.title{font-size:23px;font-weight:650;letter-spacing:-.04em}.title svg{color:var(--blue);width:31px}.mini{font:12px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+button,select{font:inherit;cursor:pointer;color:var(--ink);border:1px solid var(--line);background:#202b38;border-radius:8px;padding:9px 14px;min-height:38px}
+button:hover,select:hover{border-color:var(--blue)}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+button:disabled{opacity:.55;cursor:default}input[type=checkbox]{accent-color:#8dc6ff;width:18px;height:18px;margin:0}
+#lang{font:600 14px var(--mono);background:transparent;min-height:32px;padding:4px 9px}
+header .mini{color:var(--blue)}
+.project,.card{background:var(--surface);border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.project{display:grid;grid-template-columns:clamp(240px,27vw,320px) 1fr;align-items:center;background:#172332}
+.project img{display:block;object-fit:cover;width:100%;height:100%;min-height:156px;max-height:232px}
+.project>div{padding:20px clamp(22px,3vw,44px)}.project .mini{color:var(--blue)}
+.project p{margin-top:6px;max-width:68ch;color:#c8d5e2}
+.grid{display:grid;grid-template-columns:1fr 1.1fr;gap:18px;margin:18px 0}
+.card{padding:clamp(18px,2.1vw,26px);min-width:0;display:flex;flex-direction:column}
+.line{margin-bottom:16px}
+.row{min-height:65px;gap:8px;border-top:1px solid var(--line)}
+.row label{cursor:pointer;display:flex;align-items:center;gap:11px;font-weight:600}
+select{padding:7px 10px;font-size:14px;max-width:56%}
+.actions{margin-top:auto;padding-top:22px;gap:10px}
+.primary{background:var(--blue);border-color:var(--blue);color:#0d2135;font-weight:650;flex:1}
+.primary:hover{background:#b1dcff}.primary:disabled{color:#33404d}
+#reset{background:transparent}
+.explain{margin:12px 0 0;color:var(--muted);font-size:13px}
+.totals{display:flex;gap:32px;padding:0 0 15px}.totals span{color:var(--muted);font-size:14px}
+.totals b{font:500 36px var(--mono);color:var(--ink);vertical-align:middle;margin-right:9px}
+.totals div:first-child b{color:var(--green)}
+#files{list-style:none;padding:0;margin:0}
+#files li{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-top:1px solid var(--line);gap:12px}
+#files code{font:13px/1.4 var(--mono);overflow-wrap:anywhere}#files small{color:var(--muted);font-size:12px;text-align:right;flex-shrink:0}
+#files .added{color:var(--green)}
+#hint{margin:14px 0 0;color:var(--muted);font-size:14px}
+#status{color:var(--green);text-transform:none;font-size:13px;letter-spacing:0}
+footer{color:var(--muted);font-size:13px;flex-wrap:wrap}footer .mini{text-transform:none;letter-spacing:0}
+@media(max-width:830px){.grid{grid-template-columns:1fr}.project{grid-template-columns:190px 1fr}.project>div{padding:16px}.project p{font-size:14px}.card{padding:20px}}
+@media(max-width:555px){.project{grid-template-columns:1fr}.project img{min-height:0;height:138px;object-position:center 52%}header .mini{font-size:10.5px}.title{font-size:19px;gap:8px}.pair{gap:8px}.row{min-height:55px}button{font-size:14px;padding:9px 10px}select{font-size:13px}.totals{gap:18px}.totals b{font-size:29px}.totals span{font-size:13px}h2{font-size:17px}.line{gap:6px}.card{padding:16px}#files code{font-size:12px}#files small{max-width:38%}footer{gap:8px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="title"><svg viewBox="0 0 34 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" aria-hidden="true"><path d="M14 16l-3 3c-6 6-13-2-8-7l6-6c4-4 7-2 9 1l3 4M20 8l3-3c6-6 13 2 8 7l-6 6c-4 4-7 2-9-1l-3-4"/></svg>Drop Link</div>
+<div class="pair"><span class="mini" data-i="mode"></span><button type="button" id="lang">RU</button></div></header>
+<section class="project">
+<img src="../assets/courtyard.svg" alt="Courtyard House">
+<div><span class="mini" data-i="scene"></span><h1>Courtyard House</h1><p data-i="intro"></p></div>
+</section>
+<div class="grid">
+<section class="card"><div class="line"><h2 data-i="folders"></h2><span class="mini" id="active"></span></div>
+<div id="rules"></div><p class="explain" data-i="explain"></p>
+<div class="actions"><button id="reset" data-i="reset"></button><button id="run" class="primary" data-i="run"></button></div>
+</section>
+<section class="card" aria-live="polite" aria-atomic="true">
+<div class="line"><h2 id="heading"></h2><span class="mini" id="status"></span></div>
+<div class="totals"><div><b id="adds"></b><span id="addCaption"></span></div><div><b id="skips"></b><span id="skipCaption"></span></div></div>
+<ul id="files"></ul><p id="hint"></p>
+</section></div>
+<footer><span data-i="privacy"></span><span class="mini">Roman Matveichuk · Drop Link</span></footer>
+<noscript>Enable JavaScript to run this local simulation.</noscript>
+</main>
+<script>
+'use strict';
+const words={
+ en:{mode:'Offline simulation',scene:'Studio project  30003',intro:'Deliver the new image and collect the lighting notes. Keep the working draft on the PC. Try the same transfer twice to see what changes.',folders:'Folder rules',explain:'Each folder has one direction. If the destination already has the same file path, its contents stay untouched.',reset:'Reset',run:'Simulate transfer',again:'Run again',preview:'Transfer plan',result:'Transfer result',upload:'PC → Dropbox',download:'Dropbox → PC',will:'To add',exists:'Already there',added:'Added',skipped:'Skipped',skip:'Skip existing',newfile:'Add',sent:'Uploaded',got:'Downloaded',empty:'No files to transfer in this direction.',disabled:'Choose at least one folder.',before:'Change the folder rules to preview the new plan.',after:'Run it again to check for duplicates.',same:'No new files. Existing copies stayed untouched.',round:'Run',privacy:'Sample names in memory only. This page never opens files or contacts an account.'},
+ ru:{mode:'Демо без сети',scene:'Проект студии  30003',intro:'Передай новую иллюстрацию и забери заметки по освещению. Рабочий черновик оставь на ПК. Запусти передачу дважды и сравни результаты.',folders:'Настройки папок',explain:'У каждой папки своё направление. Если в месте назначения уже есть файл с тем же путём, его содержимое сохраняется.',reset:'Сбросить',run:'Проверить передачу',again:'Повторить',preview:'План передачи',result:'Итоги передачи',upload:'ПК → Dropbox',download:'Dropbox → ПК',will:'Добавить',exists:'Уже есть',added:'Добавлено',skipped:'Пропущено',skip:'Уже есть',newfile:'Добавить',sent:'В облако',got:'На ПК',empty:'В этом направлении файлов нет.',disabled:'Выбери хотя бы одну папку.',before:'Измени настройки папок и посмотри, как изменится план.',after:'Повтори запуск, чтобы проверить, появятся ли дубли.',same:'Новых файлов нет. Существующие копии остались без изменений.',round:'Запуск',privacy:'Здесь используются вымышленные имена в памяти. Доступа к файлам и аккаунтам нет.'}
+};
+let lang=location.hash==='#ru'?'ru':'en';
+function initial(){return [
+ {name:'Output',use:true,up:true,pc:['courtyard.png','notes.txt'],cloud:['notes.txt']},
+ {name:'Project',use:false,up:true,pc:['private-draft.txt'],cloud:[]},
+ {name:'Source',use:true,up:false,pc:['materials.txt'],cloud:['lighting.txt','materials.txt']}
+]}
+function inspect(folders,apply=false){
+ const entries=[];
+ for(const f of folders){
+   if(!f.use)continue;
+   const [origin,target]=f.up?[f.pc,f.cloud]:[f.cloud,f.pc];
+   for(const name of origin){
+     const skip=target.includes(name);
+     if(apply&&!skip)target.push(name);
+     entries.push({path:f.name+'/'+name,skip,up:f.up});
+   }
+ }
+ return entries;
+}
+const el=id=>document.getElementById(id),make=t=>document.createElement(t);
+let folders=initial(),last=null,round=0;
+function edit(){last=null;paint()}
+function drawRules(){
+ el('rules').replaceChildren();
+ const w=words[lang];
+ for(const f of folders){
+  const row=make('div'),label=make('label'),box=make('input'),menu=make('select');
+  row.className='row';box.type='checkbox';box.checked=f.use;label.append(box,f.name);
+  menu.append(new Option(w.upload,'up'),new Option(w.download,'down'));
+  menu.value=f.up?'up':'down';menu.disabled=!f.use;menu.setAttribute('aria-label',f.name);
+  box.onchange=()=>{f.use=box.checked;menu.disabled=!f.use;edit()};
+  menu.onchange=()=>{f.up=menu.value==='up';edit()};
+  row.append(label,menu);el('rules').append(row);
+ }
+}
+function paint(){
+ const w=words[lang],rows=last||inspect(folders),adds=rows.filter(r=>!r.skip).length,active=folders.filter(f=>f.use).length;
+ el('active').textContent=active+' / 3';
+ el('heading').textContent=last?w.result:w.preview;
+ el('status').textContent=last?w.round+' '+round:'';
+ el('adds').textContent=adds;el('skips').textContent=rows.length-adds;
+ el('addCaption').textContent=last?w.added:w.will;el('skipCaption').textContent=last?w.skipped:w.exists;
+ el('files').replaceChildren();
+ for(const r of rows){
+  const li=make('li'),code=make('code'),tag=make('small');code.textContent=r.path;
+  tag.textContent=r.skip?(last?w.skipped:w.skip):(last?(r.up?w.sent:w.got):w.newfile);
+  if(!r.skip)tag.className='added';
+  li.append(code,tag);el('files').append(li);
+ }
+ el('hint').textContent=!active?w.disabled:!rows.length?w.empty:last?(adds?w.after:w.same):w.before;
+ el('run').disabled=!active||!rows.length;
+ el('run').textContent=last?w.again:w.run;
+}
+function translate(){
+ document.documentElement.lang=lang;
+ document.querySelectorAll('[data-i]').forEach(e=>e.textContent=words[lang][e.dataset.i]);
+ el('lang').textContent=lang==='en'?'RU':'EN';
+ drawRules();paint();
+}
+el('run').onclick=()=>{last=inspect(folders,true);round++;paint()};
+el('reset').onclick=()=>{folders=initial();last=null;round=0;drawRules();paint()};
+el('lang').onclick=()=>{lang=lang==='en'?'ru':'en';translate()};
+translate();
+</script>
+</body></html>

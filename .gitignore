@@ -1,0 +1,29 @@
+# Local credentials, user projects, backups and runtime output
+config.json
+config.json.*
+briefs/
+*.bak
+backups/
+*.log
+.env
+.env.*
+.droplink-config-*.tmp
+
+# Python and build products
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+.pytest_cache/
+.test-tmp/
+public/
+*.lnk
+.codex/
+
+*.exe
+*.zip
+*.part
+*.mp4
+.idea/
+.vscode/

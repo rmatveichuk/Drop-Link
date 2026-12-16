@@ -1,0 +1,1 @@
+"""Drop Link desktop application."""
